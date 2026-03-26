@@ -1,0 +1,78 @@
+:root {
+  --bg: #f3f4f6;
+  --text: #1f2937;
+  --panel: #ffffff;
+  --grid: #d1d5db;
+  --snake: #111827;
+  --food: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.game-wrap {
+  max-width: 520px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--grid);
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.hud p {
+  margin: 0;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  gap: 1px;
+  background: var(--grid);
+  border: 1px solid var(--grid);
+  aspect-ratio: 1 / 1;
+}
+
+.cell {
+  background: #fff;
+}
+
+.cell.snake {
+  background: var(--snake);
+}
+
+.cell.food {
+  background: var(--food);
+}
+
+.controls {
+  margin-top: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.controls button {
+  padding: 0.5rem;
+}
+
+.help {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}

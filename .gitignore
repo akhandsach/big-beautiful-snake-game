@@ -1,0 +1,5 @@
+# .gitignore
+node_modules
+.vercel
+dev-server.mjs
+snake-logic.test.mjs
